@@ -1,0 +1,139 @@
+{
+  "cards": [
+    {
+      "id": "PKM-0001",
+      "nama": "Charizard VSTAR",
+      "set": "Brilliant Stars",
+      "nomor_kartu": "018/172",
+      "rarity": "Ultra Rare",
+      "harga": 850000,
+      "stok": 3
+    },
+    {
+      "id": "PKM-0002",
+      "nama": "Pikachu EX",
+      "set": "Surging Sparks",
+      "nomor_kartu": "057/191",
+      "rarity": "Double Rare",
+      "harga": 250000,
+      "stok": 5
+    },
+    {
+      "id": "PKM-0003",
+      "nama": "Mewtwo V",
+      "set": "Pokemon GO",
+      "nomor_kartu": "030/078",
+      "rarity": "Ultra Rare",
+      "harga": 400000,
+      "stok": 4
+    },
+    {
+      "id": "PKM-0004",
+      "nama": "Gengar VMAX",
+      "set": "Fusion Strike",
+      "nomor_kartu": "157/264",
+      "rarity": "Secret Rare",
+      "harga": 1200000,
+      "stok": 2
+    },
+    {
+      "id": "PKM-0005",
+      "nama": "Rayquaza VMAX",
+      "set": "Evolving Skies",
+      "nomor_kartu": "111/203",
+      "rarity": "Ultra Rare",
+      "harga": 1500000,
+      "stok": 1
+    },
+    {
+      "id": "PKM-0006",
+      "nama": "Umbreon VMAX",
+      "set": "Evolving Skies",
+      "nomor_kartu": "095/203",
+      "rarity": "Secret Rare",
+      "harga": 2500000,
+      "stok": 1
+    },
+    {
+      "id": "PKM-0007",
+      "nama": "Lugia VSTAR",
+      "set": "Silver Tempest",
+      "nomor_kartu": "139/195",
+      "rarity": "Ultra Rare",
+      "harga": 950000,
+      "stok": 2
+    },
+    {
+      "id": "PKM-0008",
+      "nama": "Arceus VSTAR",
+      "set": "Brilliant Stars",
+      "nomor_kartu": "123/172",
+      "rarity": "Ultra Rare",
+      "harga": 700000,
+      "stok": 3
+    },
+    {
+      "id": "PKM-0009",
+      "nama": "Greninja EX",
+      "set": "Twilight Masquerade",
+      "nomor_kartu": "106/167",
+      "rarity": "Double Rare",
+      "harga": 350000,
+      "stok": 6
+    },
+    {
+      "id": "PKM-0010",
+      "nama": "Gardevoir EX",
+      "set": "Paldean Fates",
+      "nomor_kartu": "029/091",
+      "rarity": "Special Illustration Rare",
+      "harga": 650000,
+      "stok": 2
+    },
+    {
+      "id": "PKM-0011",
+      "nama": "Miraidon EX",
+      "set": "Scarlet & Violet",
+      "nomor_kartu": "081/198",
+      "rarity": "Double Rare",
+      "harga": 280000,
+      "stok": 5
+    },
+    {
+      "id": "PKM-0012",
+      "nama": "Koraidon EX",
+      "set": "Scarlet & Violet",
+      "nomor_kartu": "125/198",
+      "rarity": "Double Rare",
+      "harga": 275000,
+      "stok": 4
+    },
+    {
+      "id": "PKM-0013",
+      "nama": "Iron Hands EX",
+      "set": "Paradox Rift",
+      "nomor_kartu": "070/182",
+      "rarity": "Ultra Rare",
+      "harga": 550000,
+      "stok": 3
+    },
+    {
+      "id": "PKM-0014",
+      "nama": "Roaring Moon EX",
+      "set": "Paradox Rift",
+      "nomor_kartu": "124/182",
+      "rarity": "Ultra Rare",
+      "harga": 600000,
+      "stok": 2
+    },
+    {
+      "id": "PKM-0015",
+      "nama": "Terapagos EX",
+      "set": "Stellar Crown",
+      "nomor_kartu": "128/142",
+      "rarity": "Special Illustration Rare",
+      "harga": 900000,
+      "stok": 1
+    }
+  ]
+}
